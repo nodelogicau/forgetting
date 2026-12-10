@@ -48,7 +48,7 @@ The paper's prose in `docs/index.html` SHALL be one block element per paragraph,
 - **THEN** the diff touches no more than the wrapped lines of that paragraph
 
 ### Requirement: The page opens with a paper's title block
-The page SHALL open with a title block, not a product hero: the series name "Forgetting", the title "Remember forward.", the paper's subtitle, an epigraph quoting "It's a poor sort of memory that only works backwards" and crediting the White Queen in Lewis Carroll's *Through the Looking-Glass*, and a status paragraph stating that the paper is a draft, that nothing in it is normative, and linking to https://particulars.fyi, https://intentions.fyi and https://episodes.fyi. The status paragraph SHALL say that episodes is itself a draft for as long as its README declares nothing. The References SHALL list *Through the Looking-Glass*. The title block SHALL contain no buttons or calls to action, and no heading on the page SHALL name a writer.
+The page SHALL open with a title block, not a product hero: the series name "Forgetting", the title "Remember forward.", the paper's subtitle, an epigraph quoting "It's a poor sort of memory that only works backwards" and crediting the White Queen in Lewis Carroll's *Through the Looking-Glass*, and a status paragraph stating that the paper is a draft, that nothing in it is normative, and linking to https://particulars.fyi, https://intentions.fyi and https://episodes.fyi. The status paragraph SHALL call a format a draft if and only if that format's README declares no version. The References SHALL list *Through the Looking-Glass*. The title block SHALL contain no buttons or calls to action, and no heading on the page SHALL name a writer.
 
 #### Scenario: A reader arrives
 - **WHEN** the page loads at the top on a desktop viewport
@@ -63,8 +63,8 @@ The page SHALL open with a title block, not a product hero: the series name "For
 - **THEN** the browser lands on that format's site
 
 #### Scenario: The status of episodes is read
-- **WHEN** the status paragraph is read while the episodes README opens with "Nothing in this document is declared"
-- **THEN** the paragraph says that episodes is a draft
+- **WHEN** the status paragraph is read while the episodes README declares `episodes/0.1`
+- **THEN** the paragraph does not call episodes a draft
 
 ### Requirement: The typography serves reading, not promotion
 The page SHALL be set as a paper: a serif system font stack, one left-aligned text column of about 46rem, links in the text colour and underlined, and no accent colour. Colour SHALL be limited to the text, muted-text, rule and background tokens. Draft notes, tables and the figure SHALL be distinguished by rules, italics and weight, not by fills or hues.
@@ -74,11 +74,11 @@ The page SHALL be set as a paper: a serif system font stack, one left-aligned te
 - **THEN** each one is a neutral (background, text, muted text, or rule) in both schemes, and no element uses a colour outside them
 
 ### Requirement: The figure shows the kinds of memory over the provenance spine
-The title block's figure SHALL show four kinds of memory. Three SHALL be drawn as formats in the solid style: semantic, labelled particulars; prospective, labelled intentions; and episodic, labelled episodes. One SHALL be drawn as a gap, in a visibly different style: procedural. While the episodes README declares nothing, the episodes element SHALL carry a visible *draft* tag inside its box. The figure SHALL show provenance as a band beneath all four. The particulars, intentions and episodes elements SHALL link to their sites. The SVG SHALL carry a `<title>` and `<desc>`, and the `<desc>` and the caption SHALL agree with the drawing about which kinds are formats, which is a draft, and which is the gap.
+The title block's figure SHALL show four kinds of memory. Three SHALL be drawn as formats in the solid style: semantic, labelled particulars; prospective, labelled intentions; and episodic, labelled episodes. One SHALL be drawn as a gap, in a visibly different style: procedural. An element SHALL carry a visible *draft* tag inside its box if and only if its format's README declares no version. The figure SHALL show provenance as a band beneath all four. The particulars, intentions and episodes elements SHALL link to their sites. The SVG SHALL carry a `<title>` and `<desc>`, and the `<desc>` and the caption SHALL agree with the drawing about which kinds are formats, which if any is a draft, and which is the gap.
 
 #### Scenario: The diagram is read
-- **WHEN** the figure is read
-- **THEN** three kinds appear as formats, episodes among them tagged as a draft, one appears as a gap, and provenance spans all four
+- **WHEN** the figure is read while all three formats declare a version
+- **THEN** three kinds appear as formats with no draft tag, one appears as a gap, and provenance spans all four
 
 #### Scenario: The diagram is read against the paper
 - **WHEN** each label is compared with §2, §4 and §8
@@ -111,7 +111,7 @@ Every *Draft note* in the paper SHALL be rendered as a distinct element, labelle
 - **THEN** the note is removed, its answer is carried in the surrounding argument, and the page still satisfies *Every note is marked*
 
 ### Requirement: Claims about a format agree with its README
-Nothing the page states about what particulars, intentions or episodes does SHALL contradict that format's README on `main` at the time of publication. The page MAY argue for why a format is as it is.
+Nothing the page states about what particulars, intentions or episodes does SHALL contradict that format's README on `main` at the time of publication. The page MAY argue for why a format is as it is. The page SHALL NOT call a format a draft once its README declares a version.
 
 #### Scenario: The format sections are checked
 - **WHEN** §5, §6 and §7 are read against the particulars and intentions READMEs
@@ -120,6 +120,10 @@ Nothing the page states about what particulars, intentions or episodes does SHAL
 #### Scenario: The episodic passages are checked
 - **WHEN** §7, §8 and §9, and Figure 2's description and caption, are read against the episodes README
 - **THEN** no sentence asserts a behaviour that README contradicts, and in particular none says that an episode names or cites an intention
+
+#### Scenario: A declared format is searched for
+- **WHEN** the page is searched for "draft" near "episodes" while the episodes README declares `episodes/0.1`
+- **THEN** no occurrence describes episodes as a draft
 
 ### Requirement: The footer's licence statement agrees with the repository
 The footer SHALL state that the whitepaper is released under CC0 1.0 Universal, and this SHALL match the `LICENSE` file and the README's License section.
@@ -134,4 +138,15 @@ The footer SHALL state that the whitepaper is released under CC0 1.0 Universal, 
 #### Scenario: A reader opens the README
 - **WHEN** the first screen of the README is read
 - **THEN** the link to forgetting.fyi is visible
+
+### Requirement: Every cited work is in the References
+Every work the paper's body cites, by author and year or by title, SHALL appear in the References. The References SHALL group works as Philosophy, Psychology, Design, and Agents and evaluation, and SHALL order each group by the work's first publication.
+
+#### Scenario: A citation is traced
+- **WHEN** an author named in a parenthetical citation or with a title in the body is looked up in the References
+- **THEN** an entry for that work is found
+
+#### Scenario: A group is read
+- **WHEN** the entries in one References group are read in order
+- **THEN** their first-publication dates do not decrease
 
