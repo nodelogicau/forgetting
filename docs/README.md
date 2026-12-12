@@ -21,7 +21,7 @@ intentions or episodes does must agree with that format's README on `main`.
 - A draft note is
   `<aside class="draft-note"><p class="label">Draft note</p> … </aside>`.
 - Cross-references to other sections link to their ids, as in
-  `<a href="#gaps">section 8</a>`.
+  `<a href="#gaps">section 9</a>`.
 - Typographic quotes and apostrophes are written as characters (`“ ” ’`), not
   entities.
 
@@ -48,13 +48,13 @@ not change when a heading is reworded. Add new ones; don't rename these.
 | `prospective` | 6. Prospective memory: intentions |
 | `surfacing` | What surfaces with a breakdown |
 | `bad-faith` | Settled plans and bad faith |
-| `how-they-meet` | 7. How they meet |
-| `gaps` | 8. The gaps |
-| `episodic` | Episodic memory |
+| `episodic` | 7. Episodic memory: episodes |
+| `how-they-meet` | 8. How they meet |
+| `gaps` | 9. The gap |
 | `procedural` | Procedural memory |
-| `episode-to-habit` | 9. From episode to habit |
-| `measuring` | 10. Measuring it |
-| `open-questions` | 11. Open questions |
+| `episode-to-habit` | 10. From episode to habit |
+| `measuring` | 11. Measuring it |
+| `open-questions` | 12. Open questions |
 | `references` | References |
 
 ## Deployment
