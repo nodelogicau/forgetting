@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Forgetting</title>
-<meta name="description" content="Forgetting — why we externalise memory, what kinds there are, and how particulars, intentions and episodes fit together. The reasoning behind the formats.">
+<meta name="description" content="Forgetting — why we externalise memory, what kinds there are, and how particulars, intentions, episodes and technes fit together. The reasoning behind the formats.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='none' stroke='%23555555' stroke-width='4'/%3E%3Cpath d='M13 9 L20 16 L13 23' fill='none' stroke='%23555555' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <!--
   This file is the whitepaper. There is no other copy: whitepaper.md is a
@@ -17,7 +17,7 @@
   docs/README.md and do not change when a heading is reworded.
 
   Nothing here is normative. Anything the paper says about what particulars,
-  intentions or episodes does must agree with that format's README on main.
+  intentions, episodes or technes does must agree with its README on main.
 -->
 <style>
   :root {
@@ -77,7 +77,6 @@
   svg .small { font-size: 14.5px; }
   svg .lbl { fill: var(--muted); font-size: 14.5px; font-style: italic; }
   svg .box { fill: none; stroke: var(--fg); stroke-width: 1; }
-  svg .box-gap { fill: none; stroke: var(--muted); stroke-width: 1; stroke-dasharray: 4 4; }
   svg .edge { stroke: var(--fg); stroke-width: 1; fill: none; }
   svg .edge-dash { stroke: var(--muted); stroke-dasharray: 4 4; }
   svg .divider { stroke: var(--line); stroke-dasharray: 2 5; stroke-width: 1; }
@@ -129,7 +128,7 @@
     <p class="series">Forgetting</p>
     <h1>Remember forward.</h1>
     <p class="subtitle">Why we externalise memory, what kinds there are, and how
-      particulars, intentions and episodes fit together</p>
+      particulars, intentions, episodes and technes fit together</p>
 
     <blockquote class="epigraph">
       <p>&ldquo;It&rsquo;s a poor sort of memory that only works backwards.&rdquo;</p>
@@ -139,10 +138,11 @@
     <p class="status">Draft. Started 2026-10-25 from
       <a href="https://github.com/nodelogicau/particulars/issues/35">particulars#35</a>.
       Sections marked <em>Draft note</em> are where the argument is still thin or a
-      decision is open. Nothing here is normative: the specifications are
-      particulars (<a href="https://particulars.fyi">particulars.fyi</a>),
+      decision is open. Nothing here is normative: the specifications are the
+      formats particulars (<a href="https://particulars.fyi">particulars.fyi</a>),
       intentions (<a href="https://intentions.fyi">intentions.fyi</a>) and
-      episodes (<a href="https://episodes.fyi">episodes.fyi</a>).</p>
+      episodes (<a href="https://episodes.fyi">episodes.fyi</a>), and the profile
+      technes (<a href="https://technes.fyi">technes.fyi</a>).</p>
 
     <figure>
       <div class="diagram-wrap">
@@ -151,12 +151,15 @@
         <desc id="fig-desc">Four kinds of memory. Three are held by formats.
           Semantic memory, what is believed, is held by particulars. Prospective
           memory, what a person means to do, is held by intentions. Episodic
-          memory, what actually happened, is held by episodes. One is the gap:
-          procedural memory, skills and habits, needs less a format than a way
-          back to the reasons behind them, for a person or a harness. Beneath all
-          four runs provenance: every object says who wrote it.</desc>
+          memory, what actually happened, is held by episodes. The fourth,
+          procedural memory, has a profile, not a format: technes keeps a
+          written procedure, a person's or a harness's, with the reasons behind
+          it. A habit's reason is kept in intentions. Beneath all four runs
+          provenance: every object says who wrote it. The line from technes is
+          dashed because a procedure's own files don't say who wrote them; that
+          is recorded beside them.</desc>
         <text x="305" y="28" text-anchor="middle" class="lbl">the formats</text>
-        <text x="710" y="28" text-anchor="middle" class="lbl">the gap</text>
+        <text x="710" y="28" text-anchor="middle" class="lbl">the profile</text>
         <line x1="605" y1="18" x2="605" y2="150" class="divider"/>
 
         <rect x="20" y="46" width="180" height="94" rx="4" class="box"/>
@@ -174,10 +177,11 @@
         <a href="https://episodes.fyi"><text x="500" y="98" text-anchor="middle" font-weight="600">episodes</text></a>
         <text x="500" y="122" text-anchor="middle" class="small">what actually happened</text>
 
-        <rect x="620" y="46" width="180" height="94" rx="4" class="box-gap"/>
+        <rect x="620" y="46" width="180" height="94" rx="4" class="box"/>
+        <rect x="624" y="50" width="172" height="86" rx="2" class="box"/>
         <text x="710" y="72" text-anchor="middle" class="lbl">procedural</text>
-        <text x="710" y="98" text-anchor="middle" font-weight="600">a way back</text>
-        <text x="710" y="122" text-anchor="middle" class="small">to the reasons for habits</text>
+        <a href="https://technes.fyi"><text x="710" y="98" text-anchor="middle" font-weight="600">technes</text></a>
+        <text x="710" y="122" text-anchor="middle" class="small">how it is done, and why</text>
 
         <line x1="110" y1="140" x2="110" y2="180" class="edge"/>
         <line x1="305" y1="140" x2="305" y2="180" class="edge"/>
@@ -189,7 +193,8 @@
       </svg>
       </div>
       <figcaption>Figure 1. Several kinds of memory, not one store. Three have
-        formats; one is the gap.</figcaption>
+        formats. Procedural memory has a profile, which gives a written
+        procedure its reasons.</figcaption>
     </figure>
   </header>
 
@@ -206,7 +211,7 @@
       <li><a href="#prospective"><span class="n">6</span>Prospective memory: intentions</a></li>
       <li><a href="#episodic"><span class="n">7</span>Episodic memory: episodes</a></li>
       <li><a href="#how-they-meet"><span class="n">8</span>How they meet</a></li>
-      <li><a href="#gaps"><span class="n">9</span>The gap</a></li>
+      <li><a href="#gaps"><span class="n">9</span>Procedural memory: the way back</a></li>
       <li><a href="#episode-to-habit"><span class="n">10</span>From episode to habit</a></li>
       <li><a href="#measuring"><span class="n">11</span>Measuring it</a></li>
       <li><a href="#open-questions"><span class="n">12</span>Open questions</a></li>
@@ -234,9 +239,10 @@ needs the person’s attention again for a different reason. particulars holds
 semantic memory: what is believed about things in the world. intentions holds
 prospective memory: what a person means to do, and why. A third format,
 episodes, holds episodic memory: what happened.
-Procedural memory has no format, and the paper argues that, for a person or
-a harness, it needs less a format than a way back to the reasons behind
-habits and skills.</p>
+Procedural memory needs no format of its own. What it needs is a way back to
+its reasons. A habit has one in intentions. A procedure that still has to be
+consulted, by a person or a harness, is written down already, and technes, a
+profile and not a format, keeps its reasons with it.</p>
 </section>
 
 <section id="why-forget">
@@ -921,17 +927,20 @@ party; a desire whose stated reason is a belief that has since been retracted.</
 </section>
 
 <section id="gaps">
-<h2>9. The gap</h2>
-<h3 id="procedural">Procedural memory</h3>
+<h2>9. Procedural memory: the way back</h2>
+<h3 id="procedural">Consulted or withdrawn</h3>
 <p>Procedural memory doesn’t fit the argument of <a href="#why-forget">section 1</a> the way the others
-do, because it is already ready-to-hand. A practised skill withdraws on its
+do, because a practised skill is already ready-to-hand. It withdraws on its
 own: that is Heidegger’s absorbed coping, and the end point of Dreyfus and
 Dreyfus’s account of skill, in which a novice following explicit rules
 becomes an expert who no longer consults them (Dreyfus and Dreyfus 1986).
-Nobody needs a store in order to forget how to ride a bicycle. For a person,
-the family’s relationship to procedural memory runs the other way. It is
-about what gets internalised, not what gets externalised, and it has three
-parts.</p>
+Nobody needs a store in order to forget how to ride a bicycle.</p>
+<p>Not every procedure gets that far. Some are practised until they withdraw.
+Others come round too seldom for that, or are handed to a harness, and have to
+be consulted each time. That is the division that matters here, more than
+whether a person or a harness does the work. What has withdrawn is already out
+of the way, and writing its steps down adds nothing: only its reason needs
+keeping. What has to be consulted is something a store can hold.</p>
 <p><strong>Habit is where an intention ends up.</strong> A recurring intention practised for
 long enough stops needing the plan. Habit research describes the shift:
 behaviour that began as goal-directed comes to be cued by its context, and
@@ -951,58 +960,82 @@ intention the habit came from and the terminus that intention served, is what
 lets a habit be examined later. It is Frankfurt’s question again, asked of
 habits rather than desires: is this something I endorse doing?</p>
 <p><strong>Rare procedures never become habit.</strong> Renewing a certificate once a year,
-or filing a tax return, happens too seldom to be practised. These are where
-externalised know-how genuinely serves a person, and that know-how is mostly
-episodic: <em>how did I do this last time?</em> So the human case for procedural
-memory is largely a case for episodes (<a href="#episodic">section 7</a>),
-plus intentions’ retained reasons for habits, rather than a case for a
-procedural format.
-<a href="#episode-to-habit">Section 10</a> follows that case through.</p>
-<p><strong>Agent skills are delegation, not the person’s procedural memory.</strong> Skills
-(<code>SKILL.md</code>), prompts, and a DKF workspace’s <code>dkf.md</code> conventions document
-are how a harness knows how to do things. They are the harness’s procedural
-memory. When an agent does something on a person’s behalf, the person
-holds the procedure in no form at all. That is a real benefit, and it has a
-known cost: people lose the skill they delegated, and with it the ability to
-step in when the automation fails (Bainbridge 1983).</p>
-<p><strong>A harness’s procedures need the same way back.</strong> A harness that
-revises its skills as it learns which tools fail, and how, is accumulating
-procedural memory, and the argument for a person holds for it. A skill needs
-no format of its own. It already has a form, and it is know-how, a sequence
-of steps and choices, not a statement that could be true or false. What it
-lacks is its reasons, and the family already holds reasons. Each rule of
-thumb a skill relies on, such as that a search tool pages silently past a
-hundred results, is an inferred claim in particulars with a basis, as the
-rules of <a href="#episode-to-habit">section 10</a> are. The uses it was
-learned from are episodes, recorded from the harness’s own standpoint, as its
-turns in a conversation already are. A claim the harness writes with no
-person involved says so in its source. The skill points at the claims it
-rests on, informally, as an intention points at a rule. So the harness’s
-procedural memory is not a separate memory of the agent’s, but the same
-formats, written by the harness.</p>
-<aside class="draft-note">
-<p class="label">Draft note</p>
-<p>episodes records a harness’s turns from its own standpoint, but leaves
-open whether a harness may attest an act of its own that left no record. A
-use of a skill that left only a tool call may depend on how that is
-settled.</p>
-</aside>
+or filing a tax return, happens too seldom to be practised. The first time it
+comes round again the question is <em>how did I do this last time?</em>, and
+that is a question for episodes (<a href="#episodic">section 7</a>). Once it has
+been answered well, the person doesn’t want to work it out again from what
+happened. They want the procedure, written down, with what happened behind it
+in case it stops working. For the renewal, each part of that has a holder:</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>Question</th><th>Held by</th></tr>
+</thead>
+<tbody>
+<tr><td>When is it due, and why do I do it?</td><td>intentions</td></tr>
+<tr><td>What are the steps?</td><td>technes</td></tr>
+<tr><td>Why these steps?</td><td>particulars</td></tr>
+<tr><td>What happened last time?</td><td>episodes</td></tr>
+</tbody>
+</table>
+</div>
+<p>The intention falling due is what brings the procedure back to mind, and it
+is the moment to ask whether the reasons for its steps still hold.</p>
+<p><strong>A written procedure lacks its reasons, not a form.</strong> It already has a
+form. Agent Skills (2025) describes one, a <code>SKILL.md</code> file of instructions
+with a line saying when to use them, which a person can read and a harness can
+follow. And a procedure is know-how, a sequence of steps and choices, not a
+statement that could be true or false. The rules of thumb behind the steps
+<em>are</em> true or false, such as that a renewal breaks when the TTL is long, or
+that a search tool pages silently past a hundred results. Those are inferred
+claims in particulars with a basis, as the rules of
+<a href="#episode-to-habit">section 10</a> are, and the uses they were learned from
+are episodes. So procedural memory needs no format of its own. It needs the
+procedure to point at what the family already holds.
+<a href="https://technes.fyi">technes</a> is that and little more: a profile of
+Agent Skills in which a skill names the claims it rests on and the episodes it
+was drawn from, a better way of doing it is a new version that says what it
+replaced, and a record kept beside the skill says whether this is how things
+are done, and who decided. To anything that has never heard of technes, the
+skill is an ordinary skill.</p>
+<p><strong>A harness’s skills are its procedural memory.</strong> Skills, prompts, and a
+DKF workspace’s <code>dkf.md</code> conventions document are how a harness knows how to
+do things. A harness that revises its skills as it learns which tools fail,
+and how, is accumulating procedural memory, and it consults a skill whenever
+it uses one, so the argument for a person’s rare procedures holds for it
+unchanged. Its rules of thumb are claims, and a claim it writes with no person
+involved says so in its source. Its uses of a skill are episodes from its own
+standpoint, as its turns in a conversation are, taken from the record the use
+left and never from its word alone. So the harness’s procedural memory is not
+a separate memory of the agent’s, but the same formats and the same profile,
+written by the harness.</p>
 <p><strong>Standing practice is the person’s.</strong> A harness may draft an
 intention but not make it firm (<a href="#provenance">section 4</a>), and the
 same line runs through procedures. A harness may draft a procedure and try
 it, and the trial and what came of it are episodes like any other. Making it
-the way things are done for the person is the person’s act, or a policy the
-person set. A procedure set aside is retired, not erased: its claims and
-episodes stay, so the reason it was dropped can still be read, as reserve
-forgetting asks (<a href="#two-forgettings">section 1</a>).</p>
-<p><strong>What the person keeps is the way back.</strong> That is the answer
-the family can give to Bainbridge’s irony. A person can’t keep a skill they
-have delegated, because they no longer practise it. They can keep the way
-back to why the harness does it that way, and that is what they need to step
-in when it fails, to take the procedure over, or to decide not to. A harness
-whose procedures lived in a memory of its own would cut that chain, and its
-practice would be as invisible to the person as a habit is from the
-inside.</p>
+the way things are done for the person is the person’s act, or falls under a
+policy the person set, and that holds whether the person will carry it out or
+the harness will. A procedure set aside is retired, not erased: its steps, its
+reasons and the record of who decided all stay, so it can still be read, as
+reserve forgetting asks (<a href="#two-forgettings">section 1</a>).</p>
+<p><strong>What the person keeps is the procedure and the way back.</strong> Delegation
+has a known cost. People lose the skill they delegated, and with it the
+ability to step in when the automation fails (Bainbridge 1983). The family
+can’t prevent that, because a person who no longer practises a skill doesn’t
+keep it. But the procedure the harness follows is one the person can read, and
+so are the reasons for it, and that is what they need to step in when it
+fails, to take the work back, or to decide not to. It is not the same as still
+having the skill. Knowing how to do something is not knowing a set of
+instructions for it (Ryle 1949), and someone who takes a task back starts as
+Dreyfus’s novice does, following rules, until practice does its work. A
+harness whose procedures lived in a memory of its own would leave them not even
+that, and its practice would be as invisible to the person as a habit is from
+the inside.</p>
+<p><strong>Most procedures aren’t worth writing down.</strong> The ones that are
+practised will withdraw, and the ones that are neither rare nor delegated never
+need consulting. Only a rare procedure or a delegated one earns its place. A
+person who felt obliged to write up everything they do would have made the
+store the thing in the way (<a href="#open-questions">section 12</a>).</p>
 </section>
 
 <section id="episode-to-habit">
@@ -1103,16 +1136,24 @@ enough becomes habit, as <a href="#procedural">section 9</a> describes, and inte
 person mark it so. A habit generates no instances, but it stays active and
 grounded in its terminus, so its reason stays readable. The plan stops being
 planned without being thrown away.</p>
+<p><strong>Some rules become procedures instead.</strong> A rule of thumb for an
+occasion too rare to practise, or for work a harness does, is not on its way
+to habit. It is taken up into a procedure that will be consulted, and the
+procedure names the rule among its reasons. This also gives a home to a rule
+whose occasion is a condition and not a date, such as before any deploy. An
+occasion in intentions is a cadence, which can’t say that, but a skill says
+when it is to be used.</p>
 <p><strong>The way back.</strong> Moving forward is a kind of forgetting: a habit
 doesn’t consult its plan, and a plan doesn’t reread its evidence. What makes
 that forgetting safe is that the store keeps the chain, and every link in it
 is a citation. The habit is still the recurring intention it came from, the
 intention points at the rule it rests on, and the rule rests on the episodes
 it was inferred from. <em>Why do I do this?</em> is answered by walking the chain,
-and the answer ends at things that happened, not at an assertion. This is the
-way back that Figure 1 asks of procedural memory, and it is why procedural
-memory needs no format of its own. It needs the chain, and the provenance
-spine already makes chains walkable.</p>
+and the answer ends at things that happened, not at an assertion. A written
+procedure joins the same chain partway along, at the rules it rests on. This
+is the way back that <a href="#procedural">section 9</a> asks for, and it is why
+procedural memory needs no format of its own. It needs the chain, and the
+provenance spine already makes chains walkable.</p>
 <p>The person’s end of the chain holds. A habit keeps its intention, and an
 intention its terminus, by the format’s own rules. The pointer from an
 intention to a claim is informal and never resolved, which is the loose
@@ -1141,15 +1182,20 @@ Agent memory tends to produce the opposite. The reflections that agents
 write about their own experience (Park et al. 2023; Shinn et al. 2023) are
 rules of thumb, and when they don’t cite the episodes they came from, they
 are the fluent unsourced claim that particulars is built to refuse. A skill
-whose rules cite their basis is the corrective. When a claim it rests on is
-retracted, the rule goes stale, and the skill that points at it comes back to
-the person as a breakdown, as a rule of thumb does.</p>
+whose rules cite their basis is the corrective.</p>
+<p>For a procedure, the breakdown arrives one step at a time. When a claim
+beneath a rule is retracted, the rule goes stale but the procedure does not,
+because the rule may still hold, and that has to be judged first. When the
+rule itself is withdrawn, every procedure that names it is stale, and comes
+back to the person as a breakdown. That is a report and not a decision. The
+procedure keeps the standing the person gave it until they, or a policy of
+theirs, say otherwise.</p>
 <aside class="draft-note">
 <p class="label">Draft note</p>
-<p>An occasion in intentions is a cadence. A rule of thumb whose
-occasion is a condition, such as before any deploy, has no natural home, and
-neither has a maxim such as never deploying on a Friday: the first is not on
-a calendar, and the second is not something to do.</p>
+<p>A maxim, such as never deploying on a Friday, has no natural
+home. It is not on a calendar, so it is not a recurring intention, and it is
+not something to do, so it is not a procedure, though a procedure for
+deploying can carry it as a constraint.</p>
 </aside>
 </section>
 
@@ -1216,8 +1262,9 @@ before authorship is lost?</li>
 alike. The motivation is about the person; the benchmarks are about the
 agent. One reading is that the agent is the harness that keeps a person’s
 externalised self. For procedures, <a href="#procedural">section 9</a>
-answers in part: the same formats serve both, with the harness as author,
-and as subject where its own practice is in question.</li>
+answers in part: what matters is whether a procedure is consulted, not who
+carries it out. The same formats and the same profile serve both, with the
+harness as author, and as subject where its own practice is in question.</li>
 <li><strong>Does a terminus invite bad faith?</strong>
 <a href="#bad-faith">Section 6</a> answers Sartre by holding plans as
 <em>ipse</em>, kept by being stood by, not as facts about the person. But a
@@ -1248,6 +1295,7 @@ Part I §5.</li>
 <li>Jorge Luis Borges, “Funes the Memorious” (1942), in
 <em>Ficciones</em>.</li>
 <li>Jean-Paul Sartre, <em>Being and Nothingness</em> (1943), part I, ch. 2.</li>
+<li>Gilbert Ryle, <em>The Concept of Mind</em> (1949), ch. 2.</li>
 <li>Albert Camus, <em>The Rebel</em> (1951), tr. Anthony Bower, “Thought at the
 Meridian”.</li>
 <li>Harry Frankfurt, “Freedom of the will and the concept of a person”,
@@ -1345,15 +1393,19 @@ behavior”, <em>UIST</em> (2023).</li>
 learning”, <em>NeurIPS</em> (2023).</li>
 <li>Di Wu et al., “LongMemEval: benchmarking chat assistants on long-term
 interactive memory” (2024).</li>
+<li><a href="https://agentskills.io/specification">Agent Skills</a>, specification
+(2025).</li>
 </ul>
-<h3>The formats</h3>
+<h3>The formats and the profile</h3>
 <p class="formats"><a href="https://github.com/nodelogicau/particulars">particulars</a> ·
 <a href="https://github.com/nodelogicau/particulars-bench">particulars-bench</a> ·
 <a href="https://github.com/nodelogicau/intentions">intentions</a> ·
 <a href="https://github.com/nodelogicau/intentions-bench">intentions-bench</a> ·
 <a href="https://github.com/nodelogicau/episodes">episodes</a>
 (<a href="https://episodes.fyi">episodes.fyi</a>) ·
-<a href="https://github.com/nodelogicau/episodes-bench">episodes-bench</a></p>
+<a href="https://github.com/nodelogicau/episodes-bench">episodes-bench</a> ·
+<a href="https://github.com/nodelogicau/technes">technes</a>
+(<a href="https://technes.fyi">technes.fyi</a>)</p>
 </section>
 
   </article>
@@ -1364,8 +1416,9 @@ interactive memory” (2024).</li>
   <div class="wrap">
     <p>Forgetting is a whitepaper from <a href="https://github.com/nodelogicau">Node Logic</a>
       on the reasoning behind <a href="https://particulars.fyi">particulars</a>,
-      <a href="https://intentions.fyi">intentions</a> and
-      <a href="https://episodes.fyi">episodes</a>. It is released under CC0 1.0
+      <a href="https://intentions.fyi">intentions</a>,
+      <a href="https://episodes.fyi">episodes</a> and
+      <a href="https://technes.fyi">technes</a>. It is released under CC0 1.0
       Universal. <a href="https://github.com/nodelogicau/forgetting">Source on GitHub</a>.</p>
   </div>
 </footer>

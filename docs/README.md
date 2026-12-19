@@ -4,13 +4,13 @@ The Forgetting whitepaper: one hand-written HTML file, no build step, no
 JavaScript, no external requests. Served by GitHub Pages from this `docs/`
 directory on `main`, with the custom domain in `CNAME`.
 
-Unlike particulars.fyi, intentions.fyi and episodes.fyi, this page is not an
-introduction to something kept elsewhere. `index.html` is the paper, and the
+Unlike particulars.fyi, intentions.fyi, episodes.fyi and technes.fyi, this page
+is not an introduction to something kept elsewhere. `index.html` is the paper, and the
 only copy of it. `whitepaper.md` at the root is a stub pointing here; its git
 history holds the paper up to the move. Edit the prose in `index.html`.
 
 Nothing in the paper is normative. Anything it says about what particulars,
-intentions or episodes does must agree with that format's README on `main`.
+intentions, episodes or technes does must agree with its README on `main`.
 
 ## Editing
 
@@ -50,8 +50,8 @@ not change when a heading is reworded. Add new ones; don't rename these.
 | `bad-faith` | Settled plans and bad faith |
 | `episodic` | 7. Episodic memory: episodes |
 | `how-they-meet` | 8. How they meet |
-| `gaps` | 9. The gap |
-| `procedural` | Procedural memory |
+| `gaps` | 9. Procedural memory: the way back |
+| `procedural` | Consulted or withdrawn |
 | `episode-to-habit` | 10. From episode to habit |
 | `measuring` | 11. Measuring it |
 | `open-questions` | 12. Open questions |
