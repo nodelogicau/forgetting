@@ -25,10 +25,10 @@
 
 Each step is outward-facing. Do it only when the author says so.
 
-- [ ] 4.1 Commit and push, and check that the live page shows the edition.
-- [ ] 4.2 Tag `12102ca` as `2026-12-12` and release it, noting that it is the
+- [x] 4.1 Commit and push, and check that the live page shows the edition.
+- [x] 4.2 Tag `12102ca` as `2026-12-12` and release it, noting that it is the
   last text before technes and carries no edition line.
-- [ ] 4.3 Tag the published commit with its edition's date and release it,
+- [x] 4.3 Tag the published commit with its edition's date and release it,
   saying what changed in the argument since 2026-12-12.
-- [ ] 4.4 Follow the status paragraph's link and check that both editions are
+- [x] 4.4 Follow the status paragraph's link and check that both editions are
   listed and their text can be opened.
