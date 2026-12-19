@@ -48,7 +48,7 @@ The paper's prose in `docs/index.html` SHALL be one block element per paragraph,
 - **THEN** the diff touches no more than the wrapped lines of that paragraph
 
 ### Requirement: The page opens with a paper's title block
-The page SHALL open with a title block, not a product hero: the series name "Forgetting", the title "Remember forward.", the paper's subtitle, an epigraph quoting "It's a poor sort of memory that only works backwards" and crediting the White Queen in Lewis Carroll's *Through the Looking-Glass*, and a status paragraph stating that the paper is a draft, that nothing in it is normative, and linking to https://particulars.fyi, https://intentions.fyi and https://episodes.fyi. The status paragraph SHALL call a format a draft if and only if that format's README declares no version. The References SHALL list *Through the Looking-Glass*. The title block SHALL contain no buttons or calls to action, and no heading on the page SHALL name a writer.
+The page SHALL open with a title block, not a product hero: the series name "Forgetting", the title "Remember forward.", the paper's subtitle, an epigraph quoting "It's a poor sort of memory that only works backwards" and crediting the White Queen in Lewis Carroll's *Through the Looking-Glass*, and a status paragraph stating that the paper is a draft, that nothing in it is normative, and linking to https://particulars.fyi, https://intentions.fyi, https://episodes.fyi and https://technes.fyi. The status paragraph SHALL call a format or profile a draft if and only if its README declares no version. The References SHALL list *Through the Looking-Glass*. The title block SHALL contain no buttons or calls to action, and no heading on the page SHALL name a writer.
 
 #### Scenario: A reader arrives
 - **WHEN** the page loads at the top on a desktop viewport
@@ -59,12 +59,12 @@ The page SHALL open with a title block, not a product hero: the series name "For
 - **THEN** *Through the Looking-Glass* is listed there
 
 #### Scenario: A reader follows a sibling link
-- **WHEN** the particulars.fyi, intentions.fyi or episodes.fyi link in the status paragraph is activated
-- **THEN** the browser lands on that format's site
+- **WHEN** the particulars.fyi, intentions.fyi, episodes.fyi or technes.fyi link in the status paragraph is activated
+- **THEN** the browser lands on that site
 
-#### Scenario: The status of episodes is read
-- **WHEN** the status paragraph is read while the episodes README declares `episodes/0.1`
-- **THEN** the paragraph does not call episodes a draft
+#### Scenario: The status of each sibling is read
+- **WHEN** the status paragraph is read while the episodes README declares `episodes/0.1` and the technes README declares `technes/0.1`
+- **THEN** the paragraph calls neither a draft, and calls technes a profile
 
 ### Requirement: The typography serves reading, not promotion
 The page SHALL be set as a paper: a serif system font stack, one left-aligned text column of about 46rem, links in the text colour and underlined, and no accent colour. Colour SHALL be limited to the text, muted-text, rule and background tokens. Draft notes, tables and the figure SHALL be distinguished by rules, italics and weight, not by fills or hues.
@@ -74,19 +74,19 @@ The page SHALL be set as a paper: a serif system font stack, one left-aligned te
 - **THEN** each one is a neutral (background, text, muted text, or rule) in both schemes, and no element uses a colour outside them
 
 ### Requirement: The figure shows the kinds of memory over the provenance spine
-The title block's figure SHALL show four kinds of memory. Three SHALL be drawn as formats in the solid style: semantic, labelled particulars; prospective, labelled intentions; and episodic, labelled episodes. One SHALL be drawn as a gap, in a visibly different style: procedural. An element SHALL carry a visible *draft* tag inside its box if and only if its format's README declares no version. The figure SHALL show provenance as a band beneath all four. The particulars, intentions and episodes elements SHALL link to their sites. The SVG SHALL carry a `<title>` and `<desc>`, and the `<desc>` and the caption SHALL agree with the drawing about which kinds are formats, which if any is a draft, and which is the gap.
+The title block's figure SHALL show four kinds of memory. Three SHALL be drawn as formats in the solid style: semantic, labelled particulars; prospective, labelled intentions; and episodic, labelled episodes. Procedural SHALL be drawn as a profile, labelled technes, in a style visibly different from the formats'. No kind SHALL be drawn or described as a gap. An element SHALL carry a visible *draft* tag inside its box if and only if its README declares no version. The figure SHALL show provenance as a band beneath all four. The particulars, intentions, episodes and technes elements SHALL link to their sites. The SVG SHALL carry a `<title>` and `<desc>`, and the `<desc>` and the caption SHALL agree with the drawing about which kinds are formats, which is a profile, and which if any is a draft. The `<desc>` SHALL say that a habit's reason is kept in intentions.
 
 #### Scenario: The diagram is read
-- **WHEN** the figure is read while all three formats declare a version
-- **THEN** three kinds appear as formats with no draft tag, one appears as a gap, and provenance spans all four
+- **WHEN** the figure is read while all three formats and technes declare a version
+- **THEN** three kinds appear as formats and one as a profile, none has a draft tag, and provenance spans all four
 
 #### Scenario: The diagram is read against the paper
-- **WHEN** each label is compared with *Memory, briefly* (`memory`), *The provenance spine* (`provenance`), *Episodic memory: episodes* (`episodic`) and *The gap* (`gaps`)
+- **WHEN** each label is compared with the sections with ids `memory`, `provenance`, `episodic` and `gaps`
 - **THEN** no label says something those sections do not
 
-#### Scenario: A reader follows a format in the figure
-- **WHEN** the particulars, intentions or episodes label in the figure is activated
-- **THEN** the browser lands on that format's site
+#### Scenario: A reader follows a label in the figure
+- **WHEN** the particulars, intentions, episodes or technes label in the figure is activated
+- **THEN** the browser lands on that site
 
 ### Requirement: The paper has a contents list and stable section ids
 A contents list SHALL link to the Summary, every numbered section, and the References. Each of these SHALL carry a hand-chosen `id` that does not change when its heading's wording changes. `docs/README.md` SHALL list the ids as the page's deep-linking interface.
@@ -111,19 +111,23 @@ Every *Draft note* in the paper SHALL be rendered as a distinct element, labelle
 - **THEN** the note is removed, its answer is carried in the surrounding argument, and the page still satisfies *Every note is marked*
 
 ### Requirement: Claims about a format agree with its README
-Nothing the page states about what particulars, intentions or episodes does SHALL contradict that format's README on `main` at the time of publication. The page MAY argue for why a format is as it is. The page SHALL NOT call a format a draft once its README declares a version.
+Nothing the page states about what particulars, intentions, episodes or technes does SHALL contradict that format's or profile's README on `main` at the time of publication. The page MAY argue for why a format or profile is as it is. The page SHALL NOT call a format or profile a draft once its README declares a version.
 
 #### Scenario: The format sections are checked
 - **WHEN** *Semantic memory: particulars* (`semantic`), *Prospective memory: intentions* (`prospective`) and *How they meet* (`how-they-meet`) are read against the particulars and intentions READMEs
 - **THEN** no sentence asserts a behaviour the relevant README contradicts
 
 #### Scenario: The episodic passages are checked
-- **WHEN** *Episodic memory: episodes* (`episodic`), *How they meet* (`how-they-meet`) and *From episode to habit* (`episode-to-habit`), and Figure 2's description and caption, are read against the episodes README
-- **THEN** no sentence asserts a behaviour that README contradicts, and in particular none says that an episode names or cites an intention
+- **WHEN** *Episodic memory: episodes* (`episodic`), *How they meet* (`how-they-meet`), the section with id `gaps` and *From episode to habit* (`episode-to-habit`), and Figure 2's description and caption, are read against the episodes README
+- **THEN** no sentence asserts a behaviour that README contradicts, and in particular none says that an episode names or cites an intention, or that a harness may attest an act of its own
+
+#### Scenario: The procedural passages are checked
+- **WHEN** the sections with ids `gaps` and `episode-to-habit`, and Figure 1's description, are read against the technes README
+- **THEN** no sentence asserts a behaviour that README contradicts
 
 #### Scenario: A declared format is searched for
-- **WHEN** the page is searched for "draft" near "episodes" while the episodes README declares `episodes/0.1`
-- **THEN** no occurrence describes episodes as a draft
+- **WHEN** the page is searched for "draft" near "episodes" or "technes" while their READMEs declare `episodes/0.1` and `technes/0.1`
+- **THEN** no occurrence describes either as a draft
 
 ### Requirement: The footer's licence statement agrees with the repository
 The footer SHALL state that the whitepaper is released under CC0 1.0 Universal, and this SHALL match the `LICENSE` file and the README's License section.
@@ -133,11 +137,15 @@ The footer SHALL state that the whitepaper is released under CC0 1.0 Universal, 
 - **THEN** all three agree
 
 ### Requirement: The README points at the site
-`README.md` SHALL link to https://forgetting.fyi as the place to read the whitepaper and SHALL NOT link to `whitepaper.md` as the paper.
+`README.md` SHALL link to https://forgetting.fyi as the place to read the whitepaper and SHALL NOT link to `whitepaper.md` as the paper. It SHALL name particulars, intentions and episodes as formats and technes as a profile, each with a link.
 
 #### Scenario: A reader opens the README
 - **WHEN** the first screen of the README is read
 - **THEN** the link to forgetting.fyi is visible
+
+#### Scenario: The family is listed
+- **WHEN** the README's introduction is read against the paper's Summary
+- **THEN** both name the same formats and the same profile
 
 ### Requirement: Every cited work is in the References
 Every work the paper's body cites, by author and year or by title, SHALL appear in the References. The References SHALL group works as Philosophy, Psychology, Design, and Agents and evaluation, and SHALL order each group by the work's first publication.
@@ -150,56 +158,68 @@ Every work the paper's body cites, by author and year or by title, SHALL appear 
 - **WHEN** the entries in one References group are read in order
 - **THEN** their first-publication dates do not decrease
 
-### Requirement: The procedural gap holds for the harness too
-The paper SHALL treat a harness's procedural memory as it treats a person's: as needing a way back to its reasons, not a format. It SHALL say that the rules of thumb a skill relies on are claims with a basis and that the uses behind them are episodes, both from the harness's standpoint, and that making a procedure standing practice is the person's act or a policy the person set.
-
-#### Scenario: Procedural memory is read
-- **WHEN** *Procedural memory* (`procedural`) is read
-- **THEN** it says that a harness's skills are its procedural memory, that they need no format of their own, and that the reasons behind a skill are held as claims and episodes written by the harness
-
-#### Scenario: Avowal is checked for procedures
-- **WHEN** *Procedural memory* (`procedural`) is read against the avowal over attribution of *The provenance spine* (`provenance`)
-- **THEN** it says that a harness may draft and try a procedure, but that only the person, or a policy the person set, makes it standing practice, and that a retired procedure keeps its trace
-
-#### Scenario: A skill's reason is retracted
-- **WHEN** *Its breakdown* in *From episode to habit* (`episode-to-habit`) is read
-- **THEN** it says that a skill resting on a retracted claim goes stale and surfaces to the person as a breakdown, as a rule of thumb does
-
-#### Scenario: The question is no longer open
-- **WHEN** *Open questions* (`open-questions`) and the draft notes in *From episode to habit* (`episode-to-habit`) are read
-- **THEN** neither asks whether the harness's procedural memory belongs in the family, and *Procedural memory* and *From episode to habit* carry the answer
-
-#### Scenario: The figure still shows a gap
-- **WHEN** Figure 1 and its `<desc>` are read against *Procedural memory* (`procedural`)
-- **THEN** procedural memory is still drawn as the gap, and the `<desc>` says it needs a way back to its reasons for a person or a harness
-
-### Requirement: The paper names no mechanism for procedures
-The paper SHALL argue where a procedure's reasons are kept without naming a protocol, a file-format field, a status value or a registry for doing so. It MAY name the Agent Skills format or the MCP Skills extension as examples of how harnesses hold skills. How a skill links to its claims and episodes SHALL be left to an implementation profile outside the paper.
-
-#### Scenario: The procedural passages are searched
-- **WHEN** *The gap* (`gaps`), *From episode to habit* (`episode-to-habit`) and *Open questions* (`open-questions`) are searched for frontmatter keys, protocol method names, status values or a registry's tool names
-- **THEN** none is found
-
-#### Scenario: A cited specification is traced
-- **WHEN** the body cites the Agent Skills specification or the MCP Skills extension
-- **THEN** the work is listed under *Agents and evaluation* in the References, ordered by first publication
-
 ### Requirement: Each format has its own section
-The paper SHALL give each format a numbered section of its own, in the order semantic memory and particulars (`semantic`), prospective memory and intentions (`prospective`), episodic memory and episodes (`episodic`), and SHALL place *How they meet* (`how-they-meet`) directly after them. Procedural memory, the one kind without a format, SHALL have its own numbered section, *The gap* (`gaps`), after *How they meet*. Every in-text reference of the form "section N" SHALL name the number of the section that contains the id it links to.
+The paper SHALL give each format a numbered section of its own, in the order semantic memory and particulars (`semantic`), prospective memory and intentions (`prospective`), episodic memory and episodes (`episodic`), and SHALL place *How they meet* (`how-they-meet`) directly after them. Procedural memory, the one kind held by a profile and not a format, SHALL have its own numbered section, *Procedural memory: the way back* (`gaps`), after *How they meet*. Every in-text reference of the form "section N" SHALL name the number of the section that contains the id it links to.
 
 #### Scenario: The contents list is read
 - **WHEN** the contents list is read in order
-- **THEN** *Semantic memory: particulars*, *Prospective memory: intentions* and *Episodic memory: episodes* are consecutive numbered entries, followed by *How they meet* and then *The gap*
+- **THEN** *Semantic memory: particulars*, *Prospective memory: intentions* and *Episodic memory: episodes* are consecutive numbered entries, followed by *How they meet* and then *Procedural memory: the way back*
 
 #### Scenario: An old deep link to episodic memory is opened
 - **WHEN** a URL ending `#episodic` is opened
 - **THEN** the browser lands on the start of *Episodic memory: episodes*
 
-#### Scenario: The gap section is read
+#### Scenario: An old deep link to procedural memory is opened
+- **WHEN** a URL ending `#gaps` or `#procedural` is opened
+- **THEN** the browser lands in *Procedural memory: the way back*
+
+#### Scenario: The procedural section is read
 - **WHEN** the section with id `gaps` is read
-- **THEN** it treats procedural memory only, and refers to episodic memory as a format with its own section, not as a gap
+- **THEN** its subject is procedural memory, and it refers to episodic memory as a format with its own section, not as a gap
 
 #### Scenario: The cross-references are checked
 - **WHEN** each link whose text is "section N" or "Section N" is followed
 - **THEN** its target id lies in the section numbered N
+
+### Requirement: Procedural memory keeps a way back, whoever acts
+The paper SHALL divide procedures by whether they are consulted or have withdrawn into habit, not by whether a person or a harness carries them out. It SHALL say that a habit keeps its reason in intentions, and that a procedure still consulted, whether a person's rare procedure or a harness's skill, is written down with its reasons, for which it names technes. It SHALL say that procedural memory needs no format of its own because a written procedure already has a form, and that what it lacked was its reasons: the rules of thumb it relies on are claims with a basis, and the uses behind it are episodes. It SHALL say that making a procedure standing practice is the person's act or a policy the person set.
+
+#### Scenario: Procedural memory is read
+- **WHEN** the section with id `gaps` is read
+- **THEN** it says that technes serves procedures a person carries out as well as a harness's skills, and that habits stay with intentions
+
+#### Scenario: A rare procedure is followed through
+- **WHEN** the passage on rare procedures is read
+- **THEN** it says what intentions, technes, particulars and episodes each hold for one such procedure, and does not say that the human case is a case for episodes instead of written procedures
+
+#### Scenario: Avowal is checked for procedures
+- **WHEN** *Consulted or withdrawn* (`procedural`) is read against the avowal over attribution of *The provenance spine* (`provenance`)
+- **THEN** it says that a harness may draft and try a procedure, but that only the person, or a policy the person set, makes it standing practice, and that a retired procedure keeps its trace
+
+#### Scenario: Delegation is answered
+- **WHEN** the passage answering Bainbridge is read
+- **THEN** it says that the person can keep both the procedure and the way back to its reasons, and that having the text is not having the skill
+
+#### Scenario: A procedure's reason is withdrawn
+- **WHEN** *Its breakdown* in *From episode to habit* (`episode-to-habit`) is read
+- **THEN** it says that a procedure goes stale when a claim it names is withdrawn, that a claim beneath that one being withdrawn makes the rule stale and not the procedure, and that staleness is reported to the person and changes nothing by itself
+
+#### Scenario: Upkeep is bounded
+- **WHEN** the section with id `gaps` is read
+- **THEN** it says that only rare or delegated procedures are worth writing down
+
+### Requirement: The paper names technes but not its mechanism
+The paper SHALL name technes as the profile that gives a written procedure its reasons, and SHALL call it a profile, not a format. It SHALL NOT name a protocol method, a file-format field, a status value, a command or a registry for doing so; those are left to the technes README. It MAY name the Agent Skills format or the MCP Skills extension as examples of how harnesses hold skills. Ordinary words such as draft, trial, standing practice and retired are not status values.
+
+#### Scenario: The procedural passages are searched
+- **WHEN** the sections with ids `gaps`, `episode-to-habit` and `open-questions` are searched for the names of technes's fields, frontmatter keys, protocol methods, commands or tools
+- **THEN** none is found
+
+#### Scenario: technes is described
+- **WHEN** every mention of technes on the page is read
+- **THEN** none calls it a format, or the fourth format
+
+#### Scenario: A cited specification is traced
+- **WHEN** the body cites the Agent Skills specification or the MCP Skills extension
+- **THEN** the work is listed under *Agents and evaluation* in the References, ordered by first publication
 
