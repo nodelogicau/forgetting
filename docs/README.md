@@ -25,6 +25,28 @@ intentions, episodes or technes does must agree with its README on `main`.
 - Typographic quotes and apostrophes are written as characters (`“ ” ’`), not
   entities.
 
+## Editions
+
+The paper is published in dated editions, such as `2026-12-20`, not under
+version numbers. The date is the day the edition is published. A second
+edition on the same day takes a suffix, `2026-12-20.2`.
+
+A change to the argument is a new edition: a position taken, dropped or
+corrected, a section added or removed, or a draft note settled. A correction
+to wording, markup or styling is not, so the page may differ from its tag by
+corrections. When in doubt, make an edition.
+
+1. In the commit that changes the argument, change the date in the status
+   paragraph and in the footer's citation line. Pushing `main` publishes, so
+   don't leave the date for a later commit.
+2. Push, and check that https://forgetting.fyi shows the new date.
+3. Tag the published commit with the date and push the tag.
+4. Create a GitHub release from the tag. Say what changed in the argument
+   since the last edition, and link to `docs/index.html` at the tag.
+
+Never move or delete a tag: follow a mistaken edition with another. Don't keep
+earlier editions in `docs/`, where the page is the only copy of the paper.
+
 ## Section ids
 
 These are the page's deep-linking interface. They are chosen by hand and do
