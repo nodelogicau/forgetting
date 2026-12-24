@@ -136,7 +136,7 @@
     </blockquote>
 
     <p class="status">Draft, edition of
-      <a href="https://github.com/nodelogicau/forgetting/releases">2026-12-24.3</a>.
+      <a href="https://github.com/nodelogicau/forgetting/releases">2026-12-24.4</a>.
       Started 2026-10-25 from
       <a href="https://github.com/nodelogicau/particulars/issues/35">particulars#35</a>.
       Sections marked <em>Draft note</em> are where the argument is still thin or a
@@ -296,8 +296,12 @@ which he insists is not amnesia: it releases a person from what they did while
 what they did is still remembered. Forgiveness needs reserve forgetting.
 Erasure is for when the trace itself is the harm.</p>
 <p>So the family holds both, and keeps them apart. Reserve forgetting is the
-default, and costs the person nothing. Erasure is redaction, and is never a
-default. In particulars and in episodes, a redaction removes text
+default, and costs the person nothing. Erasure of a trace that anything
+depends on is redaction, and is never a default. The one erasure an
+implementation may make on its own is to drop an episode that nothing cites,
+which erases only what nothing rests on, and is one reason a missing episode
+is never evidence that something didn’t happen (<a href="#how-they-meet">section 8</a>).
+In particulars and in episodes, a redaction removes text
 and keeps the object, records who removed what, when and why, is never
 undone, and happens only as a deliberate act, never as the side effect of a
 retraction, a merge or anything else. A source being deleted is not a
@@ -556,10 +560,11 @@ are what make forgetting safe.</p>
 harness, and the model, as applicable. An agent acting alone is a valid
 source, and so is a person working without one; a source naming neither is
 malformed.</li>
-<li><strong>Authors are particulars.</strong> The person who asserted something is a
-particular in their own right, written as a URI where it can be, so that they
-are the same person in every workspace, and can be reasoned about: whether
-their claims tend to hold up, which other claims came from them.</li>
+<li><strong>Authors are references.</strong> An author is written as a URI where one
+is known, so that the same person is recognised in every workspace. In
+particulars the reference resolves to a particular in their own right, who
+can be reasoned about: whether their claims tend to hold up, which other
+claims came from them.</li>
 <li><strong>Ids are prefixed UUIDv7.</strong> Time-ordered, so a directory listing is a
 chronology, and typed by prefix, so an id says what it points at.</li>
 <li><strong>Files over databases.</strong> YAML files in git. History, authorship and review
@@ -567,7 +572,10 @@ come from git; an index is a cache of the files, never the reverse.</li>
 <li><strong>History is kept.</strong> In particulars nothing is overwritten: a claim is
 retracted by appending a record, and belief changes only by synthesis. In
 intentions, objects are live state and are edited in place, but the events
-that happen to them are appended and never rewritten.</li>
+that happen to them are appended and never rewritten. In episodes nothing is
+revised: a better record is a new episode, and the only changes made in place
+are an observation of whether the source can still be reached, and a
+redaction.</li>
 </ul>
 <p>Provenance does two jobs. It lets an agent weigh conflicting information
 instead of overwriting it, which is what particulars’ dialectic is built on.
@@ -1451,7 +1459,7 @@ interactive memory” (2024).</li>
       <a href="https://technes.fyi">technes</a>. It is released under CC0 1.0
       Universal. <a href="https://github.com/nodelogicau/forgetting">Source on GitHub</a>.</p>
     <p>To cite it, give the edition and a section’s id, not its number, as in
-      <em>Forgetting</em>, edition of 2026-12-24.3,
+      <em>Forgetting</em>, edition of 2026-12-24.4,
       <a href="#procedural">forgetting.fyi/#procedural</a>. Numbers change between
       editions and ids don’t.</p>
   </div>
