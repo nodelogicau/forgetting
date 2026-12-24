@@ -149,6 +149,10 @@ Nothing the page states about what particulars, intentions, episodes or technes 
 - **WHEN** *Two kinds of forgetting* (`two-forgettings`) and *The provenance spine* (`provenance`) are read against the episodes README's *Source and timestamp*, *Redaction*, *What a workspace does not say* and *When an episode is recorded*
 - **THEN** no sentence says that redaction is the family's only erasure, the dropping of an episode nothing cites is named as an implementation's choice that erases only what nothing depends on, no sentence says that every format makes an author a particular, and *History is kept* covers episodes
 
+#### Scenario: The benchmarks are named
+- **WHEN** *Measuring it* (`measuring`) and *The formats* in the footer are read against the Status sections of the particulars, intentions, episodes and technes READMEs
+- **THEN** every benchmark those sections link is named in *The formats*, and *Measuring it* says what intentions-bench, episodes-bench and technes-bench each measure
+
 ### Requirement: The footer's licence statement agrees with the repository
 The footer SHALL state that the whitepaper is released under CC0 1.0 Universal, and this SHALL match the `LICENSE` file and the README's License section.
 
