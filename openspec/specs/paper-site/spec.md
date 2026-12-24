@@ -141,6 +141,10 @@ Nothing the page states about what particulars, intentions, episodes or technes 
 - **WHEN** *Open questions* (`open-questions`) is read
 - **THEN** it does not ask whether a terminus's wording invites bad faith, and *Settled plans and bad faith* (`bad-faith`) says that a terminus is titled as a practice so that it is not read as a fact about who the person is
 
+#### Scenario: A synthesis is described
+- **WHEN** *The provenance spine* (`provenance`) and *Semantic memory: particulars* (`semantic`) are read against the particulars README's *What backs a claim*, `DSYNTHESIS` and *Conflict semantics*
+- **THEN** no sentence says that every synthesis becomes a belief, a held-open synthesis is described as not a belief and not outstanding work, and a `held` claim is described as a position that carries no confidence
+
 ### Requirement: The footer's licence statement agrees with the repository
 The footer SHALL state that the whitepaper is released under CC0 1.0 Universal, and this SHALL match the `LICENSE` file and the README's License section.
 
