@@ -136,7 +136,7 @@
     </blockquote>
 
     <p class="status">Draft, edition of
-      <a href="https://github.com/nodelogicau/forgetting/releases">2026-12-24.2</a>.
+      <a href="https://github.com/nodelogicau/forgetting/releases">2026-12-24.3</a>.
       Started 2026-10-25 from
       <a href="https://github.com/nodelogicau/particulars/issues/35">particulars#35</a>.
       Sections marked <em>Draft note</em> are where the argument is still thin or a
@@ -556,9 +556,10 @@ are what make forgetting safe.</p>
 harness, and the model, as applicable. An agent acting alone is a valid
 source, and so is a person working without one; a source naming neither is
 malformed.</li>
-<li><strong>Authors are URIs.</strong> The person who asserted something is a particular in
-their own right, and can be reasoned about: whether their claims tend to
-hold up, which other claims came from them.</li>
+<li><strong>Authors are particulars.</strong> The person who asserted something is a
+particular in their own right, written as a URI where it can be, so that they
+are the same person in every workspace, and can be reasoned about: whether
+their claims tend to hold up, which other claims came from them.</li>
 <li><strong>Ids are prefixed UUIDv7.</strong> Time-ordered, so a directory listing is a
 chronology, and typed by prefix, so an id says what it points at.</li>
 <li><strong>Files over databases.</strong> YAML files in git. History, authorship and review
@@ -585,7 +586,9 @@ evidential matters as much as the author. An <code>observed</code> claim,
 testimony included, carries forward a warrant someone acquired by looking, if
 only at what they were told. An <code>inferred</code> claim is new content,
 and should name its basis, because nothing upstream preserves a warrant for
-it.</p>
+it. A <code>held</code> claim is a position, which nothing external backs, so
+there is no warrant to preserve. It carries no confidence, because a number on
+it would assert weight without warrant.</p>
 <p>It matters most when an agent does the writing. intentions puts this sharply:
 a harness may draft, but it may not make an intention firm, select a
 placement, or accept a commitment without the person’s act or a policy they
@@ -642,19 +645,21 @@ store is cheap; clutter in attention is what Harman warned against.</p>
 <p>particulars, the Dialectical Knowledge Format (DKF), holds what is believed
 about things in the world. Its objects are <strong>particulars</strong> (the things),
 <strong>claims</strong> (assertions about them, each with a source and what backs it), and
-<strong>syntheses</strong> (reconciliations of claims into a current belief, citing their
-inputs).</p>
+<strong>syntheses</strong> (reconciliations of claims, usually into a current
+belief, citing their inputs).</p>
 <p>Because claims keep their sources, a contradiction is evidence on both sides
 rather than an error. The format takes its structure from dialectic: a claim
 is met by a contrary claim, and a synthesis reconciles them, carrying the
-reasoning. The synthesis becomes the new current belief, open to being
-contradicted in turn.</p>
+reasoning. It says what kind of question was at issue: a fact, which it
+settles; a difference of context, in which each claim is true where it
+applies; or a disagreement that no evidence settles. A synthesis that concludes becomes the
+new current belief, open to being contradicted in turn.</p>
 <p>The dialectic is Hegel’s in what it keeps, not in its vocabulary. The names
 thesis, antithesis and synthesis come from Fichte and from Hegel’s expositors,
 and Hegel seldom used them. What the format takes from Hegel is
 <em>Aufhebung</em>, a word he valued because it means both to cancel and to
 preserve (<em>Science of Logic</em>, book I, the remark on sublation). A
-synthesis supersedes its inputs as the current belief and keeps them as the
+synthesis supersedes its inputs as what is current and keeps them as the
 inputs it cites. That is why nothing in particulars is overwritten. A belief
 that has been sublated still carries what it came from, and, as the Preface to
 the <em>Phenomenology of Spirit</em> puts it, a result is not the whole without
@@ -675,14 +680,24 @@ belief has an unreconciled contradiction beside it, or to reconcile it
 before acting. A belief that is only consistent if its reader does the work
 is not one anyone can safely forget. So consistency is kept where the
 writing happens, by the harness that wrote the new claim and can see what it
-conflicts with, and every later reader gets a belief that is either
-reconciled or visibly unsettled.</p>
+conflicts with, and every later reader gets a belief that is reconciled,
+visibly unsettled, or held open on purpose.</p>
 <p>On arrival does not mean interrupting the person on arrival. The harness
 reconciles what it can, and records why in a synthesis that names it as the
 source. It brings the person in only where the reconciliation needs their
 judgement, or where the change stands in the way of something they mean to
 do, which is the obstinate breakdown of <a href="#how-they-meet">section 8</a>. The quiet the person gets
 comes from the work being done promptly, not from its being postponed.</p>
+<p>A disagreement that no evidence settles need not be concluded. A synthesis
+may hold its inputs open, saying what is unresolved, and the format then
+treats it as not a belief at all: it stays in view, with both sides
+intact, but a tension held on purpose is not outstanding work, and nothing
+reports it as a conflict. Sublation would produce a new position; this
+declines to. That is reserve forgetting of a disagreement
+(<a href="#two-forgettings">section 1</a>). The person can put the question down
+without answering it, and without pretending it is answered. It stays quiet
+only until something new arrives: a later claim about the same particular
+reopens it, as it would reopen any synthesis.</p>
 <p>particulars is the retrospective layer: what is known. It is deliberately
 <em>not</em> a log of events, and not a store of procedures.</p>
 </section>
@@ -1180,7 +1195,7 @@ intention its terminus, by the format’s own rules. The pointer from an
 intention to a claim is informal and never resolved, which is the loose
 coupling of <a href="#how-they-meet">section 8</a>. A rule of thumb names its instances in its
 <code>basis</code>, and particulars gives induction no synthesis method of its own,
-because a synthesis becomes the current belief about its subject and a rule
+because a synthesis becomes what is current about its subject and a rule
 of thumb is one belief among several
 (<a href="https://github.com/nodelogicau/particulars#what-an-inference-rests-on">particulars, <em>What an inference rests on</em></a>).
 A basis cites claims, not episodes. Each claim about what happened cites
@@ -1202,7 +1217,7 @@ noticed.
 Agent memory tends to produce the opposite. The reflections that agents
 write about their own experience (Park et al. 2023; Shinn et al. 2023) are
 rules of thumb, and when they don’t cite the episodes they came from, they
-are the fluent unsourced claim that particulars is built to refuse. A skill
+are the fluent unsourced claim that particulars is built to expose. A skill
 whose rules cite their basis is the corrective.</p>
 <p>For a procedure, the breakdown arrives one step at a time. When a claim
 beneath a rule is retracted, the rule goes stale but the procedure does not,
@@ -1436,7 +1451,7 @@ interactive memory” (2024).</li>
       <a href="https://technes.fyi">technes</a>. It is released under CC0 1.0
       Universal. <a href="https://github.com/nodelogicau/forgetting">Source on GitHub</a>.</p>
     <p>To cite it, give the edition and a section’s id, not its number, as in
-      <em>Forgetting</em>, edition of 2026-12-24.2,
+      <em>Forgetting</em>, edition of 2026-12-24.3,
       <a href="#procedural">forgetting.fyi/#procedural</a>. Numbers change between
       editions and ids don’t.</p>
   </div>
