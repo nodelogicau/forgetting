@@ -145,6 +145,10 @@ Nothing the page states about what particulars, intentions, episodes or technes 
 - **WHEN** *The provenance spine* (`provenance`) and *Semantic memory: particulars* (`semantic`) are read against the particulars README's *What backs a claim*, `DSYNTHESIS` and *Conflict semantics*
 - **THEN** no sentence says that every synthesis becomes a belief, a held-open synthesis is described as not a belief and not outstanding work, and a `held` claim is described as a position that carries no confidence
 
+#### Scenario: Erasure and authorship are described for the family
+- **WHEN** *Two kinds of forgetting* (`two-forgettings`) and *The provenance spine* (`provenance`) are read against the episodes README's *Source and timestamp*, *Redaction*, *What a workspace does not say* and *When an episode is recorded*
+- **THEN** no sentence says that redaction is the family's only erasure, the dropping of an episode nothing cites is named as an implementation's choice that erases only what nothing depends on, no sentence says that every format makes an author a particular, and *History is kept* covers episodes
+
 ### Requirement: The footer's licence statement agrees with the repository
 The footer SHALL state that the whitepaper is released under CC0 1.0 Universal, and this SHALL match the `LICENSE` file and the README's License section.
 
