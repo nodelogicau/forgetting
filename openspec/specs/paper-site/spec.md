@@ -206,7 +206,7 @@ The paper SHALL give each format a numbered section of its own, in the order sem
 - **THEN** its target id lies in the section numbered N
 
 ### Requirement: Procedural memory keeps a way back, whoever acts
-The paper SHALL divide procedures by whether they are consulted or have withdrawn into habit, not by whether a person or a harness carries them out. It SHALL say that a habit keeps its reason in intentions, and that a procedure still consulted, whether a person's rare procedure or a harness's skill, is written down with its reasons, for which it names technes. It SHALL say that procedural memory needs no format of its own because a written procedure already has a form, and that what it lacked was its reasons: the rules of thumb it relies on are claims with a basis, and the uses behind it are episodes. It SHALL say that making a procedure standing practice is the person's act or a policy the person set.
+The paper SHALL divide procedures by whether they are consulted or have withdrawn into habit, not by whether a person or a harness carries them out. It SHALL say that a habit keeps its reason in intentions, and that a procedure still consulted, whether a person's rare procedure or a harness's skill, is written down with its reasons, for which it names technes. It SHALL say that procedural memory needs no format of its own because a written procedure already has a form, and that what it lacked was its reasons: the rules of thumb it relies on are claims with a basis, and the uses behind it are episodes. It SHALL say that making a procedure standing practice is the person's act or a policy the person set. It SHALL say that, in Dreyfus and Dreyfus's account, a procedure written as steps is at the rule end, that a harness's skill does not withdraw because the harness consults it at every use, that the uses behind a procedure, kept as episodes, are what let it move towards cases, and that on Hubert Dreyfus's own argument a written procedure can approach expertise but not reach it.
 
 #### Scenario: Procedural memory is read
 - **WHEN** the section with id `gaps` is read
@@ -222,7 +222,7 @@ The paper SHALL divide procedures by whether they are consulted or have withdraw
 
 #### Scenario: Delegation is answered
 - **WHEN** the passage answering Bainbridge is read
-- **THEN** it says that the person can keep both the procedure and the way back to its reasons, and that having the text is not having the skill
+- **THEN** it says that the person can keep both the procedure and the way back to its reasons, and that having the text is not having the skill. It also says that what the harness offers can taper as the person's skill grows until the teaching is retired, a stage belonging to a skill in one area of the person's life and never to the person
 
 #### Scenario: A procedure's reason is withdrawn
 - **WHEN** *Its breakdown* in *From episode to habit* (`episode-to-habit`) is read
@@ -231,6 +231,10 @@ The paper SHALL divide procedures by whether they are consulted or have withdraw
 #### Scenario: Upkeep is bounded
 - **WHEN** the section with id `gaps` is read
 - **THEN** it says that only rare or delegated procedures are worth writing down
+
+#### Scenario: Stages of skill are applied to a harness's skills
+- **WHEN** *Consulted or withdrawn* (`procedural`) is read
+- **THEN** it says that a written procedure is at the rule end of the account and moves towards cases through the episodes behind it, it states Hubert Dreyfus's argument that a machine following rules can't become expert, it says the stages are disputed, and it does not say that technes holds exemplars or name any field for them
 
 ### Requirement: The paper names technes but not its mechanism
 The paper SHALL name technes as the profile that gives a written procedure its reasons, and SHALL call it a profile, not a format. It SHALL NOT name a protocol method, a file-format field, a status value, a command or a registry for doing so; those are left to the technes README. It MAY name the Agent Skills format or the MCP Skills extension as examples of how harnesses hold skills. Ordinary words such as draft, trial, standing practice and retired are not status values.
