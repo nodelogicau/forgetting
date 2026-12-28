@@ -21,7 +21,7 @@ intentions, episodes or technes does must agree with its README on `main`.
 - A draft note is
   `<aside class="draft-note"><p class="label">Draft note</p> … </aside>`.
 - Cross-references to other sections link to their ids, as in
-  `<a href="#procedural-memory">section 9</a>`.
+  `<a href="#procedural">section 9</a>`.
 - Typographic quotes and apostrophes are written as characters (`“ ” ’`), not
   entities.
 
@@ -72,9 +72,9 @@ not change when a heading is reworded. Add new ones; don't rename these.
 | `bad-faith` | Settled plans and bad faith |
 | `episodic` | 7. Episodic memory: episodes |
 | `how-they-meet` | 8. How they meet |
-| `procedural-memory` | 9. Procedural memory: the way back |
+| `procedural` | 9. Procedural memory: the way back |
 | `gaps` | 9. Procedural memory: the way back (kept for old links, on its heading) |
-| `procedural` | Consulted or withdrawn |
+| `consulted` | Consulted or withdrawn |
 | `episode-to-habit` | 10. From episode to habit |
 | `measuring` | 11. Measuring it |
 | `open-questions` | 12. Open questions |
